@@ -1,0 +1,8 @@
+{
+  "id": "rmx3910",
+  "kmi": "android15-6.6",
+  "ddkImage": "ghcr.io/ylarod/ddk-min:android15-6.6-20260313",
+  "kernelRelease": "6.6.82-android15-8-o-gfbb4819b9552-4k",
+  "patchSets": [],
+  "config": {}
+}
